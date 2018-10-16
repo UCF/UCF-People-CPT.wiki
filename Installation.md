@@ -13,14 +13,14 @@ While this plugin should work against any server running the [minimum requiremen
 ### Required plugins
 These plugins *must* be activated for UCF-People-CPT to function properly.
 
-[Advanced Custom Fields Pro](https://www.advancedcustomfields.com/pro/)
+* [Advanced Custom Fields Pro](https://www.advancedcustomfields.com/pro/)
 
 ### Supported plugins
 The plugins listed below are extended upon in this plugin--this may include custom layouts for feeds, additional functionality, etc.  These plugins are not technically required on sites running this plugin, and shouldn't be activated on sites that don't require their features.  A plugin does not have to be listed here to be compatible with UCF-People-CPT.
 
 For more information on how these plugins are extended in UCF-People-CPT, please see our [[Plugin Extensions and Overrides docs|Plugin Extensions and Overrides]].
 
-{{Bulleted list of supported plugins + links to readmes/documentation here}}
+* [UCF Post List Shortcode](https://github.com/UCF/UCF-Post-List-Shortcode)
 
 -----
 
