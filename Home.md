@@ -8,4 +8,10 @@ Welcome to the UCF-People-CPT wiki! This documentation is intended for anyone ad
 The UCF-People-CPT is a WordPress plugin developed by UCF Web Communications, intended for anyone who would like a People Custom Post type to use with WordPress.
 
 ### Project goals
-Provides a custom post type for describing people and a taxonomy for people groups.
+Provides a custom post type for describing people with categories, tags and a taxonomy for people groups. The following fields are included using Advanced Custom Post Types.
+* Title Prefix
+* Title Suffix
+* Job Title
+* Email
+* Phone
+* Order By Name - The name by which this person should be sorted when people are displayed in alphabetical lists.
