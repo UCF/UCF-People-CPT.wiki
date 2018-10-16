@@ -21,8 +21,8 @@ The plugins listed below are extended upon in this plugin--this may include cust
 For more information on how these plugins are extended in UCF-People-CPT, please see our [[Plugin Extensions and Overrides docs|Plugin Extensions and Overrides]].
 
 * [UCF Post List Shortcode](https://github.com/UCF/UCF-Post-List-Shortcode)
-** Can be used with the UCF Post List Shortcode to display a list of People
-** [ucf-post-list layout="people" post_type="person" numberposts="-1" meta_key="person_orderby_name" orderby="meta_value" order="ASC" show_image="true" tax_people_group="staff" tax_people_group__field="slug"]
+* * Can be used with the UCF Post List Shortcode to display a list of People
+* * [ucf-post-list layout="people" post_type="person" numberposts="-1" meta_key="person_orderby_name" orderby="meta_value" order="ASC" show_image="true" tax_people_group="staff" tax_people_group__field="slug"]
 
 -----
 
