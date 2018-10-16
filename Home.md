@@ -5,7 +5,7 @@ Welcome to the UCF-People-CPT wiki! This documentation is intended for anyone ad
 
 ## About this plugin
 
-The UCF-People-CPT is a WordPress plugin developed by UCF Web Communications, intended for {{Who/What? Brief, 1-2 lines}}.
+The UCF-People-CPT is a WordPress plugin developed by UCF Web Communications, intended for anyone who would like a People Custom Post time to use with WordPress.
 
 ### Project goals
 Provides a custom post type for describing people and a taxonomy for people groups.
