@@ -54,6 +54,8 @@ Before getting started: make sure you've satisfied all the [installation require
 
 2. Activate the plugin: from your site's admin, click "Plugins" in the admin menu, find UCF-People-CPT in the list of plugins, and click "Activate".
 
+3. Import field groups (dev/acf-fields.json) using the ACF importer under Custom Fields > Tools.
+
 That's it! Now you're ready to start using this plugin.
 
 ** Note that this plugin is not deployed to the WordPress plugin directory, and therefore will not notify you of plugin updates, unless you are using Github Updater.  You are responsible for keeping your copy of this plugin up-to-date with bugfixes and other new releases.
