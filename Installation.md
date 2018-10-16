@@ -18,8 +18,6 @@ These plugins *must* be activated for UCF-People-CPT to function properly.
 ### Supported plugins
 The plugins listed below are extended upon in this plugin--this may include custom layouts for feeds, additional functionality, etc.  These plugins are not technically required on sites running this plugin, and shouldn't be activated on sites that don't require their features.  A plugin does not have to be listed here to be compatible with UCF-People-CPT.
 
-For more information on how these plugins are extended in UCF-People-CPT, please see our [[Plugin Extensions and Overrides docs|Plugin Extensions and Overrides]].
-
 * [UCF Post List Shortcode](https://github.com/UCF/UCF-Post-List-Shortcode) - Can be used to display a list of people.
     - [ucf-post-list layout="people" post_type="person" numberposts="-1" meta_key="person_orderby_name"
 orderby="meta_value" order="ASC" show_image="true" tax_people_group="staff" tax_people_group__field="slug"]
